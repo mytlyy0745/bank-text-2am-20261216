@@ -1,7 +1,9 @@
 # 2 A.M. Bank Text: One Liner
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98-blue)](https://make.fun/c/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
-[![GitHub repo](https://img.shields.io/badge/GitHub-mytlyy0745%2Fbank--text--2am--20261216-black)](https://github.com/mytlyy0745/bank-text-2am-20261216)
+[![make.fun · u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
+[![rank](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/mytlyy0745/bank-text-2am-20261216/rank.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
+[![reward](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/mytlyy0745/bank-text-2am-20261216/reward.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
+
 
 One line, in the bank account's own voice, sent at 2 A.M. after an impulse purchase:
 
